@@ -3,8 +3,8 @@
 Datum: 2026-07-31
 Repozitar: `Jonaczech/nekara-web`
 Lokalni cesta: `D:\Nekara\nekara-web`
-Branch: `main`
-Posledni overeny commit: `08e639d Initial Nekara web`
+Branch: `agent/web-stabilization-brand-cms`
+Posledni overeny commit: `786de45 Stabilize web and complete CMS baseline`
 
 ## Kontext
 
@@ -43,29 +43,27 @@ Puvodni zadani pozadovalo:
 
 2. README pred touto upravou popisovalo projekt jako slozku `web/`, coz uz neodpovida aktualnimu repozitari.
 
-3. `HANDOFF.md`, `ROADMAP.md` a `CHANGELOG.md` jsou pripravene lokalne, ale zatim nejsou commitnute na GitHubu.
-
-4. Server status je pouze mock.
+3. Server status je pouze mock.
    - Realny ping Minecraft serveru zatim chybi.
    - Pred implementaci je potreba znat finalni IP, port, verzi Minecraftu a pozadovanou knihovnu/sluzbu.
 
-5. Admin changelog umi vytvaret, editovat a mazat zaznamy.
+4. Admin changelog umi vytvaret, editovat a mazat zaznamy.
 
-6. Support tickety v adminu umi menit stav na `IN_PROGRESS` nebo `CLOSED`.
+5. Support tickety v adminu umi menit stav na `IN_PROGRESS` nebo `CLOSED`.
 
-7. Samostatna sprava kategorii a tagu zatim chybi.
+6. Samostatna sprava kategorii a tagu zatim chybi.
 
-8. Verejne novinky potrebuji dotahnout filtrovani podle kategorii a strankovani.
+7. Verejne novinky potrebuji dotahnout filtrovani podle kategorii a strankovani.
 
-9. Produkcni deployment, CI/CD a zalohovani zatim nejsou pripravene.
+8. Produkcni deployment a zalohovani zatim nejsou pripravene. Zakladni CI workflow uz je v `.github/workflows/ci.yml`.
 
 ## Doporuceny dalsi krok
 
-Nejprve udelat stabilizacni vetev a commit:
+Nejprve dokoncit stabilizacni vetev a commit:
 
-1. Commitnout dokumentaci a brand assety.
+1. Zkontrolovat web lokalne v prohlizeci.
 2. Pro databazovy vyvoj pouzit x64 Node.js nebo vzdaleny PostgreSQL.
-3. Zkontrolovat web lokalne v prohlizeci.
+3. Po vizualni kontrole otevrit PR a pripravit testovaci deployment.
 
 Az potom ma smysl rozsirovat CMS funkce.
 
@@ -81,10 +79,10 @@ Az potom ma smysl rozsirovat CMS funkce.
 
 ```powershell
 cd D:\Nekara\nekara-web
-pnpm install
-pnpm typecheck
-pnpm format:check
-pnpm build
+corepack pnpm install
+corepack pnpm typecheck
+corepack pnpm format:check
+corepack pnpm build
 ```
 
 Pokud neni nastavena databaze, verejne stranky maji pouzit fallback data. Admin plne funguje az s databazi a seedem.

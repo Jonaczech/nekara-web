@@ -31,12 +31,11 @@ Aktualni technicky dluh:
 
 - Na Windows ARM64 je pro lokalni Prisma runtime potreba x64 Node.js nebo vzdaleny databazovy/runtime setup.
 - Server status je zatim mock; chybi realny Minecraft ping podle finalni IP/portu.
-- Changelog v adminu umi pridavat a mazat zaznamy, ale zatim nema plnohodnotnou editaci.
-- Support tickety se zobrazuji v adminu, ale zatim nemaji akce pro zmenu stavu.
 - Kategorie a tagy jsou v databazovem modelu, ale nemaji samostatnou admin spravu.
 - Verejne novinky zatim potrebuji dotahnout filtrovani, strankovani a lepsi UX.
 - Produkcni hosting a CI/CD workflow zatim nejsou hotove.
 - Zakladni CI workflow je pripravene v `.github/workflows/ci.yml`.
+- pnpm 11 ma povolene potrebne build skripty v `pnpm-workspace.yaml`.
 
 ## Architektura
 
@@ -82,7 +81,7 @@ Postup:
 
 ```powershell
 cd D:\Nekara\nekara-web
-pnpm install
+corepack pnpm install
 Copy-Item .env.example .env
 ```
 
@@ -103,10 +102,10 @@ MOCK_SERVER_STATUS="true"
 Pak spust:
 
 ```powershell
-pnpm db:generate
-pnpm db:push
-pnpm db:seed
-pnpm dev
+corepack pnpm db:generate
+corepack pnpm db:push
+corepack pnpm db:seed
+corepack pnpm dev
 ```
 
 Web pobezi na `http://localhost:3000`.
@@ -115,12 +114,12 @@ Admin login je na `http://localhost:3000/admin/login`.
 ## Kontroly
 
 ```powershell
-pnpm typecheck
-pnpm format:check
-pnpm build
+corepack pnpm typecheck
+corepack pnpm format:check
+corepack pnpm build
 ```
 
-Pred produkcnim nasazenim musi projit minimalne `pnpm typecheck` a `pnpm build`.
+Pred produkcnim nasazenim musi projit minimalne `corepack pnpm typecheck` a `corepack pnpm build`.
 
 ## Bezpecnost
 
