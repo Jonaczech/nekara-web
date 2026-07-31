@@ -15,15 +15,20 @@ export default async function HomePage() {
   return (
     <>
       <section className="hero">
+        <div className="hero-grid" aria-hidden="true" />
+        <div className="hero-scanline" aria-hidden="true" />
         <div className="content-width hero-content">
-          <div className="eyebrow">Nekara Arcane Gothic MMORPG</div>
+          <div className="hero-kicker">
+            <span className="signal-dot" />
+            Minecraft MMORPG / Survival Realm
+          </div>
           <BrandMark href="" />
-          <h1>
+          <h1 className="sr-only">
             Vstup do
             <br />
             světa.
           </h1>
-          <p className="lead">
+          <p className="lead hero-lead">
             {settings.slogan} Questy, dungeony, ekonomika, vlastní monstra a
             živý svět, který se mění s každým rozhodnutím.
           </p>
@@ -43,7 +48,28 @@ export default async function HomePage() {
               Zobrazit novinky
             </Link>
           </div>
-          <StatusBadge status={status} maintenance={settings.maintenanceMode} />
+          <div className="hero-status-line">
+            <StatusBadge
+              status={status}
+              maintenance={settings.maintenanceMode}
+            />
+            <span className="hero-status-copy">
+              Brána do světa je připravena
+            </span>
+          </div>
+        </div>
+        <div className="hero-visual" aria-hidden="true">
+          <div className="portal-frame portal-frame-one" />
+          <div className="portal-frame portal-frame-two" />
+          <div className="portal-core">
+            <span>NK</span>
+          </div>
+          <span className="hero-coordinate hero-coordinate-top">
+            NKR / 07.31
+          </span>
+          <span className="hero-coordinate hero-coordinate-bottom">
+            THE GATES ARE OPEN
+          </span>
         </div>
       </section>
       <div className="content-width stat-grid">

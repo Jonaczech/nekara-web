@@ -36,6 +36,7 @@ Puvodni zadani pozadovalo:
 - Markdown rendering pouziva `react-markdown` a `rehype-sanitize`.
 - Server status ma abstrakci `ServerStatusService`, DB cache a mock implementaci.
 - Logo a ikona webu jsou prevzate z launcheru a ulozene v `public/nekara-logo.png` a `public/nekara-icon.png`.
+- Verejna homepage ma animovany portal koncept, logo Nekary jako hlavni hero prvek a ikonu pouziva jen jako favicon.
 
 ## Zname problemy
 

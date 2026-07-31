@@ -22,6 +22,9 @@ Format volne vychazi z Keep a Changelog. Projekt zatim nema verejne verzovane re
 - Dokumentace jasne oznacuje web jako plnohodnotny redakcni system, ne pouze staticky web.
 - Popsan aktualni technicky dluh a nejblizsi doporuceny postup.
 - Overen TypeScript, ESLint a produkcni Next.js build.
+- Prepracovan verejny vizual homepage do animovaneho portal konceptu se samostatnym wordmarkem Nekary.
+- Viditelna ikona byla odstranena z brand komponenty; `nekara-icon.png` zustava pouze jako favicon.
+- Lokální fallback dat uz neinicializuje Prisma klienta bez `DATABASE_URL`, aby fungoval ARM64 preview.
 
 ### Known Issues
 
