@@ -13,6 +13,10 @@ export const metadata: Metadata = {
     description: "Vstup do světa Nekary.",
     type: "website",
   },
+  icons: {
+    icon: "/nekara-icon.png",
+    apple: "/nekara-icon.png",
+  },
 };
 
 export default function RootLayout({

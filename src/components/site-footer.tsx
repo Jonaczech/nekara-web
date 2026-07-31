@@ -1,14 +1,12 @@
 import Link from "next/link";
+import { BrandMark } from "@/components/brand-mark";
 
 export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="content-width footer-grid">
         <div>
-          <Link href="/" className="brand-mark">
-            <span className="brand-gem" aria-hidden="true" />
-            Nekara
-          </Link>
+          <BrandMark />
           <p>Vlastní dark-fantasy MMORPG svět a launcher.</p>
         </div>
         <div className="footer-links">

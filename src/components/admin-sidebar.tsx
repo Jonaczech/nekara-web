@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { BrandMark } from "@/components/brand-mark";
 
 export function AdminSidebar({ role }: { role: "ADMIN" | "EDITOR" }) {
   const router = useRouter();
@@ -12,10 +13,7 @@ export function AdminSidebar({ role }: { role: "ADMIN" | "EDITOR" }) {
   }
   return (
     <aside className="admin-sidebar">
-      <Link href="/admin" className="brand-mark">
-        <span className="brand-gem" aria-hidden="true" />
-        Nekara
-      </Link>
+      <BrandMark href="/admin" compact />
       <nav aria-label="Administrace">
         <Link href="/admin">Dashboard</Link>
         <Link href="/admin/novinky">Novinky</Link>
