@@ -4,7 +4,7 @@ Datum: 2026-07-31
 Repozitar: `Jonaczech/nekara-web`
 Lokalni cesta: `D:\Nekara\nekara-web`
 Branch: `agent/web-stabilization-brand-cms`
-Posledni overeny commit: `9df5af7 Redesign Nekara landing experience`
+Posledni overeny commit: `9d43a0c Update visual QA handoff`
 
 ## Kontext
 
