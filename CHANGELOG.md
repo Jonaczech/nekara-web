@@ -27,7 +27,7 @@ Format volne vychazi z Keep a Changelog. Projekt zatim nema verejne verzovane re
 
 - Windows ARM64 notebook nema kompatibilni nativni Prisma engine pro aktualni Node runtime.
 - Server status je zatim mock implementace.
-- Produkcni deployment a CI/CD jeste nejsou pripravene.
+- Produkcni deployment a deploymentova cast CI/CD jeste nejsou pripravene; zakladni kontrolni CI workflow je hotove.
 
 ## 0.1.0 - 2026-07-31
 

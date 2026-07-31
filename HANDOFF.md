@@ -4,7 +4,7 @@ Datum: 2026-07-31
 Repozitar: `Jonaczech/nekara-web`
 Lokalni cesta: `D:\Nekara\nekara-web`
 Branch: `agent/web-stabilization-brand-cms`
-Posledni overeny commit: `786de45 Stabilize web and complete CMS baseline`
+Posledni overeny commit: `f0f0b87 Fix pnpm 11 build approvals`
 
 ## Kontext
 
@@ -59,11 +59,11 @@ Puvodni zadani pozadovalo:
 
 ## Doporuceny dalsi krok
 
-Nejprve dokoncit stabilizacni vetev a commit:
+Po dokonceni stabilizacni vetve:
 
 1. Zkontrolovat web lokalne v prohlizeci.
 2. Pro databazovy vyvoj pouzit x64 Node.js nebo vzdaleny PostgreSQL.
-3. Po vizualni kontrole otevrit PR a pripravit testovaci deployment.
+3. Po vizualni kontrole dokoncit PR a pripravit testovaci deployment.
 
 Az potom ma smysl rozsirovat CMS funkce.
 
