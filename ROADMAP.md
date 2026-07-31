@@ -16,7 +16,7 @@ Stav: rozpracovano
 - [x] Overit `pnpm install`.
 - [x] Overit `pnpm typecheck`.
 - [x] Overit `pnpm build`.
-- [ ] Projit hlavni stranky lokalne v prohlizeci.
+- [x] Projit homepage lokalne v prohlizeci na desktopu i mobilu.
 
 ## Milnik 1: Funkcni CMS zaklad
 
