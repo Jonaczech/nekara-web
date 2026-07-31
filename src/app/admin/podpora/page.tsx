@@ -1,4 +1,5 @@
 import { db, isDatabaseConfigured } from "@/lib/db";
+import { updateSupportTicketStatus } from "@/app/admin/actions";
 export default async function AdminSupportPage() {
   const tickets = isDatabaseConfigured
     ? await db.supportTicket
@@ -36,7 +37,19 @@ export default async function AdminSupportPage() {
                   <br />
                   {ticket.email}
                 </td>
-                <td>{ticket.status}</td>
+                <td>
+                  <form action={updateSupportTicketStatus}>
+                    <input type="hidden" name="id" value={ticket.id} />
+                    <select name="status" defaultValue={ticket.status}>
+                      <option value="OPEN">Otevřený</option>
+                      <option value="IN_PROGRESS">Řeší se</option>
+                      <option value="CLOSED">Uzavřený</option>
+                    </select>
+                    <button className="button ghost" type="submit">
+                      Uložit
+                    </button>
+                  </form>
+                </td>
                 <td>{ticket.createdAt.toLocaleDateString("cs-CZ")}</td>
               </tr>
             ))}

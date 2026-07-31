@@ -2,6 +2,7 @@
   "name": "nekara-web",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@11.18.0",
   "scripts": {
     "dev": "next dev",
     "build": "prisma generate && next build",
@@ -31,8 +32,19 @@
     "@types/react-dom": "^19.1.6",
     "eslint": "^8.57.1",
     "eslint-config-next": "^15.5.22",
+    "prettier": "^3.6.2",
     "prisma": "^6.12.0",
     "tsx": "^4.19.4",
     "typescript": "^5.8.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@prisma/client",
+      "@prisma/engines",
+      "esbuild",
+      "prisma",
+      "sharp",
+      "unrs-resolver"
+    ]
   }
 }

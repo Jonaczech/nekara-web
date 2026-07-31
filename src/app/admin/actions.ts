@@ -85,6 +85,19 @@ export async function deleteChangelog(form: FormData) {
   revalidatePath("/admin/changelog");
 }
 
+export async function updateSupportTicketStatus(form: FormData) {
+  await requireEditor();
+  const status = value(form, "status") as "OPEN" | "IN_PROGRESS" | "CLOSED";
+  if (!["OPEN", "IN_PROGRESS", "CLOSED"].includes(status)) {
+    throw new Error("Neplatny stav ticketu.");
+  }
+  await db.supportTicket.update({
+    where: { id: value(form, "id") },
+    data: { status },
+  });
+  revalidatePath("/admin/podpora");
+}
+
 export async function saveSettings(form: FormData) {
   await requireAdmin();
   await db.siteSettings.upsert({

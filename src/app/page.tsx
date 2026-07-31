@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { NewsCard } from "@/components/news-card";
+import { BrandMark } from "@/components/brand-mark";
 import { SectionHeading } from "@/components/section-heading";
 import { StatusBadge } from "@/components/status-badge";
 import { getPublishedPosts, getSettings } from "@/lib/data";
@@ -16,6 +17,7 @@ export default async function HomePage() {
       <section className="hero">
         <div className="content-width hero-content">
           <div className="eyebrow">Nekara Arcane Gothic MMORPG</div>
+          <BrandMark href="" />
           <h1>
             Vstup do
             <br />

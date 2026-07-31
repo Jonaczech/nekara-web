@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { BrandMark } from "@/components/brand-mark";
 
 const links = [
   ["Domů", "/"],
@@ -17,10 +18,9 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="header-inner">
-        <Link href="/" className="brand-mark" onClick={() => setOpen(false)}>
-          <span className="brand-gem" aria-hidden="true" />
-          Nekara
-        </Link>
+        <span onClick={() => setOpen(false)}>
+          <BrandMark />
+        </span>
         <nav
           className={`nav-links ${open ? "open" : ""}`}
           aria-label="Hlavní navigace"

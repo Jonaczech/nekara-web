@@ -73,20 +73,36 @@ button {
 .brand-mark {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  font-family: Cinzel, Georgia, serif;
-  font-size: 1.08rem;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  gap: 9px;
+  width: 142px;
 }
-.brand-gem {
-  width: 18px;
-  height: 18px;
-  transform: rotate(45deg);
-  border: 1px solid var(--bronze-light);
-  background: linear-gradient(135deg, var(--arcane), var(--mystic));
-  box-shadow: 0 0 18px rgb(54 201 217 / 30%);
+.brand-icon {
+  width: 29px;
+  height: 29px;
+  flex: 0 0 auto;
+  object-fit: cover;
+  border-radius: 7px;
+}
+.brand-logo {
+  width: 105px;
+  height: 42px;
+  object-fit: contain;
+}
+.brand-mark-compact {
+  width: 154px;
+}
+.hero .brand-mark {
+  width: min(440px, 86vw);
+  margin: 22px 0 4px;
+}
+.hero .brand-icon {
+  width: 82px;
+  height: 82px;
+  border-radius: 18px;
+}
+.hero .brand-logo {
+  width: min(340px, 70vw);
+  height: 120px;
 }
 .nav-links {
   display: flex;
